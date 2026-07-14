@@ -39,6 +39,11 @@ export default defineConfig([
   - 手機、平板與桌面響應式版面
   - 所有內容隨專案打包，可離線閱讀
 
+  ## 公開網站與 QR Code
+
+  - 公開網站：`https://just123478.github.io/caregiver-interactive-ebook/`
+  - 高解析度 QR Code：`public/caregiver-ebook-qr.png`
+
   ## 開發
 
   - `npm run dev`：啟動開發伺服器
