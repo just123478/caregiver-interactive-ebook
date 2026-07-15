@@ -209,7 +209,7 @@ function App() {
                 </button>
                 <button className="guide-option" onClick={() => navigate('toc')} type="button">
                   <span className="guide-icon book"><Icon name="book" size={27} /></span>
-                  <span><strong>進入完整目錄</strong><small>從九大主題找到目前需要的內容</small></span>
+                  <span><strong>進入完整目錄</strong><small>從八大主題找到目前需要的內容</small></span>
                   <Icon name="arrow" size={22} />
                 </button>
                 <p className="guide-tip">右上角的 <b>A− / A+</b> 可以隨時調整字體大小</p>
@@ -220,7 +220,7 @@ function App() {
               <div className="section-heading">
                 <div>
                   <p className="eyebrow"><span></span> QUICK ACCESS</p>
-                  <h2>九大照護主題</h2>
+                  <h2>八大照護主題</h2>
                 </div>
                 <button className="text-button" onClick={() => navigate('toc')} type="button">查看完整目錄 <Icon name="arrow" size={19} /></button>
               </div>

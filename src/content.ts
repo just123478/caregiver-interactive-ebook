@@ -312,47 +312,8 @@ export const chapters: Chapter[] = [
     ],
   },
   {
-    id: 'resources',
-    number: '08',
-    title: '外部資源',
-    subtitle: '外部照護資源',
-    source: '全程照護手冊',
-    groups: [
-      {
-        id: 'advance-care',
-        title: '預立醫療決定 (AD) 與照護諮商 (ACP)',
-        paragraphs: ['依照《病人自主權利法》，在意識清楚時，全家共同討論在特定臨床條件下（如末期、不可逆昏迷）是否接受插管、電擊或人工營養。這不僅是尊重自主權，更是替家屬分擔日後沉重的倫理抉擇。'],
-      },
-      {
-        id: 'cancer-resource-center',
-        title: '癌症資源中心',
-        paragraphs: ['醫院內的中心可以諮詢保險、租借輔具或獲得營養品的補助。'],
-      },
-      {
-        id: 'hospice',
-        title: '安寧療護體系',
-        paragraphs: ['可主動向住院期間護理師提出詢問安寧個案管理師事宜。'],
-        points: [
-          '安寧住院：適合症狀劇烈需專業調藥者。',
-          '安寧共照：在一般病房接受治療時，由安寧團隊協助心理與靈性輔導。',
-          '安寧居家：醫護人員到宅提供護理、指導換藥及開立處方。',
-        ],
-      },
-      {
-        id: 'hospice-foundation',
-        title: '安寧照顧基金會',
-        paragraphs: ['看護費及哀傷關懷資源。'],
-      },
-      {
-        id: 'four-messages',
-        title: '四道人生',
-        paragraphs: ['道謝、道愛、道歉、道別。'],
-      },
-    ],
-  },
-  {
     id: 'diet-guide',
-    number: '09',
+    number: '08',
     title: '飲食指南',
     subtitle: '飲食、營養與腹水',
     source: '飲食照護建議',
